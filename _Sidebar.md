@@ -1,4 +1,5 @@
 # Spis treści
+
 ***
 
 ### [Strona główna][home]
@@ -6,9 +7,11 @@
 ***
 
 ### [Konfiguracja][Konfiguracja-środowiska-pracy]
+
 ***
 
 ### [Blok Nawigacji][blok-nawigacji]
+
 ***
 
 ### [Blok Manipulacji][blok-manipulacji]
