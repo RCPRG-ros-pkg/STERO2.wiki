@@ -13,7 +13,9 @@ System można zainstalować na dowolny wybrany przez siebie sposób.
 
 # Instalacja ROS
 
-Należy wykonać instrukcje z [tego samouczka](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html).
+
+1. Podążaj za instrukcjami na [Readme](https://github.com/RCPRG-ros-pkg/STERO2?tab=readme-ov-file#prerequisites) repozytorium.
+
 
 # Instalacja repozytorium przedmiotu STERO (ToDo)
-
+1. Podążaj za instrukcjami na [Readme](https://github.com/RCPRG-ros-pkg/STERO2?tab=readme-ov-file#setting-up-the-workspace) repozytorium.
