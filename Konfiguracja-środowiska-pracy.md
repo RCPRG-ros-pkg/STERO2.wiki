@@ -17,5 +17,5 @@ System można zainstalować na dowolny wybrany przez siebie sposób.
 1. Podążaj za instrukcjami na [Readme](https://github.com/RCPRG-ros-pkg/STERO2?tab=readme-ov-file#prerequisites) repozytorium.
 
 
-# Instalacja repozytorium przedmiotu STERO (ToDo)
+# Instalacja repozytorium przedmiotu STERO
 1. Podążaj za instrukcjami na [Readme](https://github.com/RCPRG-ros-pkg/STERO2?tab=readme-ov-file#setting-up-the-workspace) repozytorium.
